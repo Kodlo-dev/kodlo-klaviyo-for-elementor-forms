@@ -18,10 +18,13 @@ WordPress 6.6 or later, PHP 8.2 or later, active Elementor and Elementor Pro, an
 
 ## Installation
 
-1. Download and activate the plugin. Open **Elementor → Settings → Integrations → Klaviyo** and add your private API key.
-2. Edit a Pro Form or Atomic Form and add **Klaviyo** under **Actions After Submit**.
-3. Choose an operation, map Email and any other fields, and select a list if the operation requires one.
-4. For subscriptions, choose the consent source and map a dedicated acceptance field or single checkbox when using checkbox consent. Test the configured form and subscription behavior in staging.
+1. On the repository page, select **Code → Download ZIP** and extract the archive.
+2. Rename the extracted folder to `kodlo-klaviyo-for-elementor-forms`. Upload that folder to `wp-content/plugins/` so `kodlo-klaviyo-for-elementor-forms.php` sits directly inside it.
+3. In WordPress, go to **Plugins → Installed Plugins** and activate **Kodlo Klaviyo for Elementor Forms**.
+4. Open **Elementor → Settings → Integrations → Klaviyo** and add your private API key.
+5. Edit a Pro Form or Atomic Form and add **Klaviyo** under **Actions After Submit**.
+6. Choose an operation, map Email and any other fields, and select a list if the operation requires one.
+7. For subscriptions, choose the consent source and map a dedicated acceptance field or single checkbox when using checkbox consent. Test the configured form and subscription behavior in staging.
 
 ## Frequently asked questions
 
