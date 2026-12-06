@@ -1,5 +1,6 @@
 === Kodlo Klaviyo for Elementor Forms ===
 Contributors: kodlo
+Donate link: https://github.com/Kodlo-dev/kodlo-klaviyo-for-elementor-forms#donations
 Tags: elementor, klaviyo, forms, newsletter, email marketing
 Requires at least: 6.6
 Tested up to: 7.1
@@ -9,6 +10,18 @@ License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Send fields from Elementor Pro Form and Elementor 4 Atomic Form to Klaviyo using the native form editor.
+
+== Description ==
+
+= Donations =
+
+Use the address for the asset and network listed below.
+
+* **USDT (TRC20)** `TZ6pz6UJBqjzQtVLTw4SL2WYQ9owfhAt1H`
+* **USDC (Solana)** `H8tHSrYPjQM4K8S3WaXidM3mekqszUWF4LKXPsFecxvV`
+* **BTC (Bitcoin)** `14hqnFoLyzNnYqf6849HK2mZqhEnLxKWRm`
+* **ZEC (Zcash)** `t1JywZkZjFYwTA6roXhE2EzTAmcUruYHh1L`
+* **ETH (Ethereum)** `0xaa7d6941200262354ea3eb286f8252f646f8e3af`
 
 == Installation ==
 
